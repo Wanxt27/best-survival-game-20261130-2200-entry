@@ -37,4 +37,4 @@ Gather wood, stone, fiber and berries by day. Build a campfire before dusk — s
 - `screenshots/` — 4 real renders of the game (day gathering, night wolves, built camp, dawn)
 - `main.ts` — entry program: copies `game/` + `screenshots/` to `/output` and writes `dossier.json`
 
-Staged screenshots: `?shot=day`, `?shot=night`, `?shot=build`, `?shot=dawn`. Self-test: `?selftest=1`.
+Staged screenshots: `?shot=day`, `?shot=night`, `?shot=build`, `?shot=dawn`. Self-test: `?selftest=1` (8 checks, all pass in headless Chrome). Play-tested headlessly via CDP: move, chop, eat, build campfire, wolf spawn + bite, death, restart, and the day-5 win all pass.
